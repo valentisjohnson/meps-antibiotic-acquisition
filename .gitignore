@@ -1,0 +1,10 @@
+data/
+output/
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj.user
+.DS_Store
+Thumbs.db
+__pycache__/

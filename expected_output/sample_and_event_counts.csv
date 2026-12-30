@@ -1,0 +1,16 @@
+measure,value
+adults,2550
+person_years,2726
+person_years_in_both_groups,44
+group_observations,2770
+adults_in_more_than_one_year,171
+cold_person_years_pre,885
+cold_person_years_post,654
+bronch_person_years_pre,706
+bronch_person_years_post,525
+model_observations,2764
+observations_excluded_missing_covariates,6
+antibiotic_events,1383
+events_also_linked_to_specified_diagnosis,127
+percent_events_also_linked_to_specified_diagnosis,9.18293564714389
+antibiotic_fills,1575
